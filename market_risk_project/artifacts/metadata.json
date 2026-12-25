@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "source": "Synthetic correlated Student-t GARCH returns",
+  "seed": 42,
+  "observations": 3000,
+  "train_end": "2022-05-13",
+  "validation_start": "2022-05-16",
+  "validation_end": "2024-08-30",
+  "test_start": "2024-09-02",
+  "test_end": "2026-12-18",
+  "test_observations": 600,
+  "models": [
+    "Historical",
+    "Parametric",
+    "Monte Carlo",
+    "GARCH",
+    "Random Forest",
+    "LSTM"
+  ],
+  "complete": true,
+  "forecast_scores": {
+    "GARCH": {
+      "rmse": 0.8395184351310887,
+      "mae": 0.5324616104356901,
+      "qlike": 0.3413009376401278,
+      "oracle_rmse": 0.04865275343750866
+    },
+    "Random Forest": {
+      "rmse": 0.8513045604647931,
+      "mae": 0.5535326297396826,
+      "qlike": 0.3661912426935769,
+      "oracle_rmse": 0.1060968321154568
+    },
+    "LSTM": {
+      "rmse": 0.8381982680836323,
+      "mae": 0.5405616188232752,
+      "qlike": 0.3360812303018802,
+      "oracle_rmse": 0.09855340554017726
+    }
+  },
+  "model_details": {
+    "garch": {
+      "omega": 0.017603888355838492,
+      "alpha": 0.0838078690026389,
+      "beta": 0.8815066106746204
+    },
+    "rf_min_samples_leaf": 50,
+    "rf_val_qlike": 0.316683953709923,
+    "lstm": {
+      "epochs_run": 14,
+      "best_validation_qlike": 0.27232620120048523,
+      "architecture": "LSTM(1,16) + linear + softplus",
+      "sequence_length": 30
+    }
+  },
+  "weights": {
+    "Equity": 0.55,
+    "Government bond": 0.3,
+    "FX": 0.15
+  },
+  "python": "3.12.16",
+  "package_versions": {
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "scipy": "1.17.0",
+    "scikit-learn": "1.8.0",
+    "torch": "2.6.0+cpu",
+    "fastapi": "0.141.1",
+    "streamlit": "1.69.0",
+    "langchain": "1.7.1",
+    "langchain-openai": "1.8.11",
+    "plotly": "6.9.0"
+  }
+}
