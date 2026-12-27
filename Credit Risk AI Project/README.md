@@ -133,35 +133,3 @@ Credit Risk AI Project/
 ├── docs/                       # Detailed methodology and verification
 └── screenshots/                # Actual local application screenshots
 ```
-
-## Running the application
-
-**Python 3.12 recommended.** From the project folder, install dependencies and run the launcher in an activated Python environment:
-
-```bash
-python -m pip install -r requirements.txt
-python launch.py
-```
-
-Open [http://127.0.0.1:8501](http://127.0.0.1:8501). Select the included synthetic data or upload the historical credit data and new portfolio files. Click **Run Full Analysis**.
-
-For Anaconda users, create and activate an isolated environment first:
-
-```bash
-conda create -n creditrisk python=3.12 -y
-conda activate creditrisk
-```
-
-For the optional AI assistant, enter an OpenAI API key directly into the password-masked field in the application. The key is not included in the repository. OpenAI requests may incur charges. Do not publish secrets or upload confidential loan records.
-
-### Testing
-
-```bash
-python -m pytest -q
-```
-
-Nine tests passed in the development environment. The analysis and generative AI workflow were also demonstrated successfully in a local Windows environment. See [test results](docs/Test_Results.md) and the [detailed technical guide](docs/Technical_Guide.md) for additional context.
-
-## Methodology and limitations
-
-This is an independent educational portfolio project using synthetic data and simplified assumptions. It demonstrates relevant risk modelling, analytics, automation and generative AI workflows, not an audited IFRS 9 implementation, approved banking model or production credit decision system. Scenario effects are illustrative rather than empirically calibrated macroeconomic forecasts. See [technical documentation](docs/Technical_Guide.md) and [methodology notes](knowledge/methodology.md).
