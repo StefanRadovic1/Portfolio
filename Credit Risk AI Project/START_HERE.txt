@@ -1,0 +1,17 @@
+CREDIT RISK AI — POKRETANJE NA WINDOWSU
+
+1. Raspakuj ZIP (Extract All) u poseban folder.
+2. Otvori folder CreditRiskAI.
+3. Dvaput klikni START_WINDOWS.bat.
+   Prvi put će se automatski instalirati biblioteke. Sačekaj da se proces završi.
+   Ako nemaš Python, instaliraj Python 3.12 sa python.org i označi Add Python to PATH.
+4. Otvori http://127.0.0.1:8501 u browseru ako se ne otvori automatski.
+5. Ostavi uključeno "Use included synthetic demo data" i "Retrain and validate ML models".
+6. Klikni Run Full Analysis. To je sve za prvu analizu.
+7. Za GPT asistenta: izaberi AI assistant, unesi svoj OpenAI API key i postavi pitanje.
+   Bez API ključa sve ostalo radi. OpenAI API pozivi mogu biti naplaćeni.
+8. Pri novom uploadu možeš isključiti retraining da koristiš već trenirane modele dok je backend pokrenut.
+
+Za sopstvene Excel fajlove koristi tačno kolone iz priloženih demo fajlova.
+Rezultati i ECL su demonstracioni, nisu regulatorno validirani.
+Sve detalje imaš u README.md.
